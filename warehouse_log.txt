@@ -1,0 +1,295 @@
+--- WAREHOUSE SYSTEM LOG START ---
+Producer-2 ADDED Item-3742
+Producer-1 ADDED Item-5504
+Producer-3 ADDED Item-4118
+Consumer-1 TOOK Item-3742 (Made by P-2)
+Consumer-2 TOOK Item-5504 (Made by P-1)
+Producer-2 ADDED Item-8064
+Producer-1 ADDED Item-1792
+Producer-3 ADDED Item-7838
+Consumer-1 TOOK Item-4118 (Made by P-3)
+Consumer-2 TOOK Item-8064 (Made by P-2)
+Producer-2 ADDED Item-8939
+Producer-1 ADDED Item-3467
+Producer-3 ADDED Item-1614
+Consumer-1 TOOK Item-1792 (Made by P-1)
+Consumer-2 TOOK Item-7838 (Made by P-3)
+Producer-2 ADDED Item-3193
+Producer-1 ADDED Item-7398
+Producer-3 ADDED Item-9376
+Consumer-1 TOOK Item-8939 (Made by P-2)
+Consumer-2 TOOK Item-3467 (Made by P-1)
+Producer-2 ADDED Item-2727
+Producer-1 ADDED Item-9869
+Producer-3 ADDED Item-8225
+Consumer-1 TOOK Item-1614 (Made by P-3)
+Consumer-2 TOOK Item-3193 (Made by P-2)
+Producer-2 ADDED Item-3546
+Producer-3 ADDED Item-1014
+Producer-1 ADDED Item-2714
+Consumer-1 TOOK Item-7398 (Made by P-1)
+Consumer-2 TOOK Item-9376 (Made by P-3)
+Producer-2 ADDED Item-9371
+Producer-3 ADDED Item-3322
+Consumer-1 TOOK Item-2727 (Made by P-2)
+Producer-1 ADDED Item-6869
+Consumer-2 TOOK Item-9869 (Made by P-1)
+Producer-2 ADDED Item-4635
+Consumer-1 TOOK Item-8225 (Made by P-3)
+Producer-3 ADDED Item-6476
+Consumer-2 TOOK Item-3546 (Made by P-2)
+Producer-1 ADDED Item-7994
+Consumer-1 TOOK Item-1014 (Made by P-3)
+Producer-2 ADDED Item-6114
+Consumer-2 TOOK Item-2714 (Made by P-1)
+Producer-3 ADDED Item-9371
+Consumer-1 TOOK Item-9371 (Made by P-2)
+Producer-1 ADDED Item-3392
+Consumer-2 TOOK Item-3322 (Made by P-3)
+Producer-2 ADDED Item-4844
+Consumer-1 TOOK Item-6869 (Made by P-1)
+Producer-3 ADDED Item-4528
+Consumer-2 TOOK Item-4635 (Made by P-2)
+Producer-1 ADDED Item-3213
+Consumer-1 TOOK Item-6476 (Made by P-3)
+Producer-2 ADDED Item-8343
+Consumer-2 TOOK Item-7994 (Made by P-1)
+Producer-3 ADDED Item-5957
+Consumer-1 TOOK Item-6114 (Made by P-2)
+Producer-1 ADDED Item-9997
+Consumer-2 TOOK Item-9371 (Made by P-3)
+Producer-2 ADDED Item-6148
+Consumer-1 TOOK Item-3392 (Made by P-1)
+Producer-3 ADDED Item-6762
+Consumer-2 TOOK Item-4844 (Made by P-2)
+Producer-1 ADDED Item-5431
+Consumer-1 TOOK Item-4528 (Made by P-3)
+Producer-2 ADDED Item-5392
+Consumer-2 TOOK Item-3213 (Made by P-1)
+Producer-3 ADDED Item-2872
+Consumer-1 TOOK Item-8343 (Made by P-2)
+Producer-1 ADDED Item-4003
+Consumer-2 TOOK Item-5957 (Made by P-3)
+Producer-2 ADDED Item-6920
+Consumer-1 TOOK Item-9997 (Made by P-1)
+Producer-3 ADDED Item-4952
+Consumer-2 TOOK Item-6148 (Made by P-2)
+Producer-2 ADDED Item-5350
+Consumer-1 TOOK Item-6762 (Made by P-3)
+Producer-1 ADDED Item-5615
+Consumer-2 TOOK Item-5431 (Made by P-1)
+Producer-3 ADDED Item-9387
+Consumer-1 TOOK Item-5392 (Made by P-2)
+Producer-2 ADDED Item-7419
+Consumer-2 TOOK Item-2872 (Made by P-3)
+Producer-1 ADDED Item-7069
+Consumer-1 TOOK Item-4003 (Made by P-1)
+Producer-3 ADDED Item-3205
+Consumer-2 TOOK Item-6920 (Made by P-2)
+Producer-2 ADDED Item-2022
+Consumer-1 TOOK Item-4952 (Made by P-3)
+Producer-1 ADDED Item-2384
+Consumer-2 TOOK Item-5350 (Made by P-2)
+Producer-3 ADDED Item-8939
+Consumer-1 TOOK Item-5615 (Made by P-1)
+Producer-2 ADDED Item-7588
+Consumer-2 TOOK Item-9387 (Made by P-3)
+Producer-1 ADDED Item-7219
+Consumer-1 TOOK Item-7419 (Made by P-2)
+Producer-3 ADDED Item-1774
+Consumer-2 TOOK Item-7069 (Made by P-1)
+Producer-1 ADDED Item-2188
+Consumer-1 TOOK Item-3205 (Made by P-3)
+Producer-2 ADDED Item-6406
+Consumer-2 TOOK Item-2022 (Made by P-2)
+Consumer-1 TOOK Item-2384 (Made by P-1)
+Consumer-2 TOOK Item-8939 (Made by P-3)
+Consumer-1 TOOK Item-7588 (Made by P-2)
+Consumer-2 TOOK Item-7219 (Made by P-1)
+Consumer-1 TOOK Item-1774 (Made by P-3)
+Consumer-2 TOOK Item-2188 (Made by P-1)
+Consumer-1 TOOK Item-6406 (Made by P-2)
+Producer-3 ADDED Item-2106
+Consumer-2 TOOK Item-2106 (Made by P-3)
+Producer-1 ADDED Item-3791
+Consumer-1 TOOK Item-3791 (Made by P-1)
+Producer-2 ADDED Item-2093
+Consumer-2 TOOK Item-2093 (Made by P-2)
+Producer-3 ADDED Item-8831
+Consumer-1 TOOK Item-8831 (Made by P-3)
+Producer-1 ADDED Item-9161
+Consumer-2 TOOK Item-9161 (Made by P-1)
+Producer-2 ADDED Item-6891
+Consumer-1 TOOK Item-6891 (Made by P-2)
+Producer-3 ADDED Item-7864
+Producer-1 ADDED Item-6587
+Consumer-1 TOOK Item-7864 (Made by P-3)
+Consumer-2 TOOK Item-6587 (Made by P-1)
+Producer-2 ADDED Item-1588
+Consumer-1 TOOK Item-1588 (Made by P-2)
+Producer-1 ADDED Item-9938
+Producer-3 ADDED Item-4131
+Consumer-2 TOOK Item-9938 (Made by P-1)
+Consumer-1 TOOK Item-4131 (Made by P-3)
+Producer-2 ADDED Item-7130
+Consumer-2 TOOK Item-7130 (Made by P-2)
+Producer-1 ADDED Item-3603
+Consumer-1 TOOK Item-3603 (Made by P-1)
+Producer-3 ADDED Item-4976
+Producer-2 ADDED Item-5851
+Consumer-2 TOOK Item-4976 (Made by P-3)
+Consumer-1 TOOK Item-5851 (Made by P-2)
+Producer-1 ADDED Item-8519
+Producer-3 ADDED Item-1649
+Producer-2 ADDED Item-3083
+Consumer-2 TOOK Item-8519 (Made by P-1)
+Consumer-1 TOOK Item-1649 (Made by P-3)
+Producer-1 ADDED Item-3890
+Producer-3 ADDED Item-1715
+Producer-2 ADDED Item-7381
+Consumer-2 TOOK Item-3083 (Made by P-2)
+Consumer-1 TOOK Item-3890 (Made by P-1)
+Producer-1 ADDED Item-3482
+Producer-3 ADDED Item-2959
+Producer-2 ADDED Item-2043
+Consumer-2 TOOK Item-1715 (Made by P-3)
+Consumer-1 TOOK Item-7381 (Made by P-2)
+Producer-1 ADDED Item-2724
+Producer-3 ADDED Item-6233
+Producer-2 ADDED Item-9583
+Consumer-2 TOOK Item-3482 (Made by P-1)
+Consumer-1 TOOK Item-2959 (Made by P-3)
+Producer-1 ADDED Item-2125
+Producer-3 ADDED Item-4914
+Producer-2 ADDED Item-5351
+Consumer-2 TOOK Item-2043 (Made by P-2)
+Consumer-1 TOOK Item-2724 (Made by P-1)
+Producer-1 ADDED Item-4247
+Producer-3 ADDED Item-7556
+Producer-2 ADDED Item-7082
+Consumer-2 TOOK Item-6233 (Made by P-3)
+Consumer-1 TOOK Item-9583 (Made by P-2)
+Producer-1 ADDED Item-7778
+Producer-3 ADDED Item-8087
+Consumer-2 TOOK Item-2125 (Made by P-1)
+Producer-2 ADDED Item-8881
+Consumer-1 TOOK Item-4914 (Made by P-3)
+Producer-1 ADDED Item-4627
+Consumer-2 TOOK Item-5351 (Made by P-2)
+Producer-2 ADDED Item-9791
+Consumer-1 TOOK Item-4247 (Made by P-1)
+Producer-3 ADDED Item-6510
+Consumer-2 TOOK Item-7556 (Made by P-3)
+Producer-2 ADDED Item-4176
+Consumer-1 TOOK Item-7082 (Made by P-2)
+Producer-3 ADDED Item-7378
+Consumer-2 TOOK Item-7778 (Made by P-1)
+Producer-2 ADDED Item-5233
+Consumer-1 TOOK Item-8087 (Made by P-3)
+Producer-3 ADDED Item-2815
+Consumer-2 TOOK Item-8881 (Made by P-2)
+Producer-2 ADDED Item-6405
+Consumer-1 TOOK Item-4627 (Made by P-1)
+Producer-3 ADDED Item-4569
+Consumer-2 TOOK Item-9791 (Made by P-2)
+Producer-2 ADDED Item-3935
+Consumer-1 TOOK Item-6510 (Made by P-3)
+Producer-3 ADDED Item-3125
+Consumer-2 TOOK Item-4176 (Made by P-2)
+Producer-1 ADDED Item-8877
+Consumer-1 TOOK Item-7378 (Made by P-3)
+Producer-2 ADDED Item-1116
+Consumer-2 TOOK Item-5233 (Made by P-2)
+Producer-3 ADDED Item-5761
+Consumer-1 TOOK Item-2815 (Made by P-3)
+Producer-2 ADDED Item-4584
+Consumer-2 TOOK Item-6405 (Made by P-2)
+Producer-3 ADDED Item-8946
+Consumer-1 TOOK Item-4569 (Made by P-3)
+Producer-2 ADDED Item-2061
+Consumer-2 TOOK Item-3935 (Made by P-2)
+Producer-1 ADDED Item-4953
+Consumer-1 TOOK Item-3125 (Made by P-3)
+Producer-2 ADDED Item-3245
+Consumer-2 TOOK Item-8877 (Made by P-1)
+Producer-1 ADDED Item-4154
+Consumer-1 TOOK Item-1116 (Made by P-2)
+Producer-3 ADDED Item-2817
+Consumer-2 TOOK Item-5761 (Made by P-3)
+Producer-2 ADDED Item-1573
+Consumer-1 TOOK Item-4584 (Made by P-2)
+Producer-3 ADDED Item-8130
+Consumer-2 TOOK Item-8946 (Made by P-3)
+Producer-1 ADDED Item-7206
+Consumer-1 TOOK Item-2061 (Made by P-2)
+Producer-2 ADDED Item-2315
+Consumer-2 TOOK Item-4953 (Made by P-1)
+Producer-3 ADDED Item-3481
+Consumer-1 TOOK Item-3245 (Made by P-2)
+Producer-2 ADDED Item-4308
+Consumer-2 TOOK Item-4154 (Made by P-1)
+Producer-3 ADDED Item-2675
+Consumer-1 TOOK Item-2817 (Made by P-3)
+Producer-2 ADDED Item-7210
+Consumer-2 TOOK Item-1573 (Made by P-2)
+Producer-1 ADDED Item-9843
+Consumer-1 TOOK Item-8130 (Made by P-3)
+Producer-3 ADDED Item-7481
+Consumer-2 TOOK Item-7206 (Made by P-1)
+Producer-1 ADDED Item-6118
+Consumer-1 TOOK Item-2315 (Made by P-2)
+Producer-2 ADDED Item-9486
+Consumer-2 TOOK Item-3481 (Made by P-3)
+Producer-3 ADDED Item-6742
+Consumer-1 TOOK Item-4308 (Made by P-2)
+Producer-1 ADDED Item-9695
+Consumer-2 TOOK Item-2675 (Made by P-3)
+Producer-2 ADDED Item-7458
+Consumer-1 TOOK Item-7210 (Made by P-2)
+Producer-3 ADDED Item-4899
+Consumer-2 TOOK Item-9843 (Made by P-1)
+Producer-1 ADDED Item-2831
+Consumer-1 TOOK Item-7481 (Made by P-3)
+Producer-3 ADDED Item-6926
+Consumer-2 TOOK Item-6118 (Made by P-1)
+Producer-1 ADDED Item-1225
+Consumer-1 TOOK Item-9486 (Made by P-2)
+Producer-2 ADDED Item-4700
+Consumer-2 TOOK Item-6742 (Made by P-3)
+Producer-1 ADDED Item-8296
+Consumer-1 TOOK Item-9695 (Made by P-1)
+Producer-3 ADDED Item-4486
+Consumer-2 TOOK Item-7458 (Made by P-2)
+Producer-2 ADDED Item-3425
+Consumer-1 TOOK Item-4899 (Made by P-3)
+Producer-3 ADDED Item-2295
+Consumer-2 TOOK Item-2831 (Made by P-1)
+Producer-2 ADDED Item-2150
+Consumer-1 TOOK Item-6926 (Made by P-3)
+Producer-3 ADDED Item-2103
+Consumer-2 TOOK Item-1225 (Made by P-1)
+Producer-1 ADDED Item-6380
+Consumer-1 TOOK Item-4700 (Made by P-2)
+Producer-2 ADDED Item-2227
+Consumer-2 TOOK Item-8296 (Made by P-1)
+Producer-1 ADDED Item-6270
+Consumer-1 TOOK Item-4486 (Made by P-3)
+Producer-3 ADDED Item-3209
+Consumer-2 TOOK Item-3425 (Made by P-2)
+Producer-2 ADDED Item-1203
+Consumer-1 TOOK Item-2295 (Made by P-3)
+Producer-1 ADDED Item-8826
+Consumer-2 TOOK Item-2150 (Made by P-2)
+Producer-2 ADDED Item-2602
+Consumer-1 TOOK Item-2103 (Made by P-3)
+Producer-1 ADDED Item-6350
+Consumer-2 TOOK Item-6380 (Made by P-1)
+Producer-2 ADDED Item-9542
+Consumer-1 TOOK Item-2227 (Made by P-2)
+Producer-3 ADDED Item-2693
+Consumer-2 TOOK Item-6270 (Made by P-1)
+Producer-2 ADDED Item-2925
+Consumer-1 TOOK Item-3209 (Made by P-3)
+Producer-3 ADDED Item-4082
+Consumer-2 TOOK Item-1203 (Made by P-2)
+Producer-1 ADDED Item-6489
