@@ -1,6 +1,5 @@
 
 # File: circular_buffer.py
-# Member Name: Saad Zia
 # Role: Buffer Logic & Memory Management
 # Description: This file implements the Circular Buffer manually 
 # without using Python's built-in Queue library.
