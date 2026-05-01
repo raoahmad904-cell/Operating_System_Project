@@ -1,6 +1,5 @@
 
 # File: warehouse_ops.py
-# Member: Ahmad Rashid
 # logic for threads and locking
 
 
