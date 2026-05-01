@@ -1,6 +1,5 @@
 # ============================================================
 # File: main.py
-# Responsible Member: Hasaan Ashraf
 # Task: "Classy" UI Visualization & System Integration
 # ============================================================
 
